@@ -210,6 +210,7 @@ I can offer you a promotional spot here for up to one month.
 |:-----:|:---------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------------------:|
 | 21.07 | Google Research |   ACL2022   |            [Deduplicating Training Data Makes Language Models Better](https://aclanthology.org/2022.acl-long.577/)            |
 | 22.04 |    Anthropic    |    arxiv    | [Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862) |
+| 25.09 | ByteDance Seed & HKBU | ICLR2026 | [Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check](https://arxiv.org/abs/2509.11629) |
 
 
 
