@@ -138,6 +138,7 @@ I can offer you a promotional spot here for up to one month.
 | 21.10 |    Stanford     |  ICLR2022   |      [Large language models can be strong differentially private learners](https://openreview.net/forum?id=bVuP3ltATMz)      |
 | 22.02 | Google Research |  ICLR2023   |             [Quantifying Memorization Across Neural Language Models](https://openreview.net/forum?id=TatRHT_1cK)             |
 | 22.02 | UNC Chapel Hill |  ICML2022   | [Deduplicating Training Data Mitigates Privacy Risks in Language Models](https://proceedings.mlr.press/v162/kandpal22a.html) |
+| 26.06 | Polytechnique Montréal | EuroS&PW 2026 | [The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans](https://doi.org/10.1109/eurospw72509.2026.00008) ([arXiv:2606.09844](https://arxiv.org/abs/2606.09844), [code](https://github.com/yagobski/interlocutor-effect)) |
 
 ### 📖Tutorials, Articles, Presentations and Talks
 
